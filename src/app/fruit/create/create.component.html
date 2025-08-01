@@ -1,0 +1,28 @@
+
+
+<div class="container">
+    <strong>Create Item</strong>
+    <form>
+        <div class="form-group mt-3">
+            <label>Name</label>
+            <input type="text" class="form-control" name="name" [(ngModel)]="formData.name"/>
+        </div>
+
+         <div class="form-group mt-3">
+            <label>Quantity</label>
+            <input type="text" class="form-control" name="quantity" [(ngModel)]="formData.quantity"/>
+        </div>
+
+         <div class="form-group mt-3">
+            <label>Price</label>
+            <input type="text" class="form-control"  name="price" [(ngModel)]="formData.price"/>
+        </div>
+
+        <div class="form-group mt-3">
+
+            <button type="button" class="btn btn-success" (click)="createFruit()">create</button>
+            <button class="btn btn-warning ms-2" routerLink="/fruit/home">Home</button>
+        </div>
+       
+    </form>
+</div>

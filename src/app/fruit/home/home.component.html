@@ -1,0 +1,42 @@
+
+
+<div class="container">
+
+    <div class="card">
+        <div class="card-body">
+            <div style="justify-content:center;align-items: center;display: flex;padding-bottom: 5px;">
+                <strong>Menu : Home</strong>
+            </div>
+            
+           <table class="table table-bordered table-striped table-hover">
+                <thead>
+                    <tr>
+                        <th>Id</th>
+                        <th>Name</th>
+                        <th>Quantity</th>
+                        <th>Price</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let item of allFruitData">
+                        <td>{{item.id}}</td>
+                        <td>{{item.name}}</td>
+                        <td>{{item.quantity}}</td>
+                        <td>{{item.price}}</td>
+                        <td>
+                            <button class="btn btn-info" [routerLink]="['/fruit/edit',item.id]">Edit</button>
+                            <button class="btn btn-danger ms-2" (click)="deleteItem(item.id)">Delete</button>
+                            
+                        </td>
+                    </tr>
+                </tbody>
+   
+           </table>
+        </div>
+
+    </div>
+
+</div>
+
+
